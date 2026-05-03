@@ -57,7 +57,7 @@ docker compose up --build
 
 ```bash
 # Build Docker image (multi-stage build)
-docker build -t load-optimizer .
+docker build -t load-optimizer
 
 # Run the container
 docker run -d -p 8080:8080 --name load-optimizer load-optimizer

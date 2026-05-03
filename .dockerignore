@@ -6,14 +6,8 @@ target/
 .DS_Store
 README.md
 HELP.md
-ARCHITECTURE.md
-TESTING.md
-DEPLOYMENT.md
-PROJECT_SUMMARY.md
-SUBMISSION_CHECKLIST.md
 .gitignore
 .gitattributes
-sample-request*.json
 test-*.sh
 run-local.sh
 build-and-run.sh
